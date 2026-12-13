@@ -7,15 +7,15 @@
 <h1 align="center">Sobre Mim</h1>
 
 <p align="left">
-  What's up? Me chamo Matheus Ylan, sou desenvolvedor Full-Stack e estudante de Análise e Desenvolvimento de Sistemas no IFPI, com formação técnica em Eletrônica. Tenho experiência no desenvolvimento de aplicações web e mobile, com foco em React, React Native, TypeScript, Node.js e integração de APIs REST, e também tenho projetos em Flutter e Django.
+  What's up? Me chamo Matheus Ylan, sou desenvolvedor Full-Stack e estudante de Análise e Desenvolvimento de Sistemas no IFPI, com formação técnica em Eletrônica. Atuo no desenvolvimento de aplicações web e mobile de ponta a ponta, com foco em React, React Native, TypeScript, Node.js e integração de APIs REST, além de projetos em Flutter e Django.
 </p>
 
 <p align="left">
-  Desde 2023, atuo como Pesquisador e Desenvolvedor no LABIRAS (Laboratory of Intelligent Robotics, Automation and Systems), participando de projetos que envolvem desenvolvimento de software, robótica, IoT, visão computacional e Inteligência Artificial.
+  Desde 2023, atuo como Pesquisador e Desenvolvedor no LABIRAS (Laboratory of Intelligent Robotics, Automation and Systems), onde desenvolvo software para projetos de robótica, IoT, visão computacional e Inteligência Artificial, atuando desde a modelagem da solução até a implementação e testes.
 </p>
 
 <p align="left">
-  Atualmente, também sou residente em Realidade Aumentada pelo IREDE, desenvolvendo experiências imersivas em WebAR. Busco aprofundar meus conhecimentos em arquitetura de software, boas práticas de desenvolvimento, Design Patterns e documentação de APIs com Swagger/OpenAPI.
+  Atualmente, Trabalho construindo APIs REST com Node.js e Express, integrando bancos de dados relacionais e não relacionais e consumindo essas APIs em interfaces web e mobile. Busco aprofundar constantemente meus conhecimentos em arquitetura de software, boas práticas de desenvolvimento, Design Patterns e documentação de APIs com Swagger/OpenAPI.
 </p>
 
 <br/>
