@@ -59,7 +59,7 @@
 <h3 align="center">Front-End</h3>
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=html,css,react,tailwind,flutter" alt="HTML, CSS, React, Tailwind CSS e Flutter" />
+  <img src="https://skillicons.dev/icons?i=html,css,react,nextjs,tailwind,flutter" alt="HTML, CSS, React, Next.js, Tailwind CSS e Flutter" />
 </p>
 
 <h3 align="center">Back-End & Bancos de Dados</h3>
@@ -71,7 +71,7 @@
 <h3 align="center">Nuvem, DevOps & Ferramentas</h3>
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=docker,vercel,linux,git,github,notion,figma" alt="Docker, Vercel, Linux, Git, GitHub, Notion e Figma" />
+  <img src="https://skillicons.dev/icons?i=docker,vercel,cloudflare,linux,git,github,notion,figma" alt="Docker, Vercel, Cloudflare (R2), Linux, Git, GitHub, Notion e Figma" />
 </p>
 
 <!-- Reserva: ativar quando eu tiver mais projetos de IA/Visão Computacional fora do IREDE -->
