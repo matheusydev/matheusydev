@@ -1,13 +1,13 @@
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:6D28D9,100:2E1065&height=220&section=header&text=Matheus%20Ylan%20Ara%C3%BAjo%20Moraes&fontSize=42&fontColor=E9D5FF&animation=fadeIn&fontAlignY=38&desc=Desenvolvedor%20Full-Stack&descAlignY=58&descAlign=50" width="100%" alt="Matheus Ylan Araújo Moraes - Desenvolvedor Full-Stack"/>
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&duration=1200&pause=800&color=A78BFA&center=true&vCenter=true&width=650&lines=%3E+inicializando+sistema...;%3E+Desenvolvedor+Full-Stack+e+Mobile;%3E+React%2C+React+Native+e+TypeScript;%3E+APIs+REST+com+Node.js+e+Express" alt="Texto animado: Desenvolvedor Full-Stack e Mobile" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&duration=2500&pause=1200&color=A78BFA&center=true&vCenter=true&width=650&lines=%3E+inicializando+sistema...;%3E+Desenvolvedor+Full-Stack+e+Mobile;%3E+React%2C+React+Native+e+TypeScript;%3E+APIs+REST+com+Node.js+e+Express;%3E+Rob%C3%B3tica%2C+IoT+e+Vis%C3%A3o+Computacional" alt="Texto animado: Desenvolvedor Full-Stack e Mobile; React, React Native e TypeScript; APIs REST com Node.js e Express; Robótica, IoT e Visão Computacional" />
 </p>
 
 <h1 align="center">Sobre Mim</h1>
 
 <p align="left">
-  What's up? Me chamo Matheus Ylan, sou desenvolvedor Full-Stack e estudante de Análise e Desenvolvimento de Sistemas no IFPI, com formação técnica em Eletrônica. Atuo no desenvolvimento de aplicações web e mobile de ponta a ponta, com foco em React, React Native, TypeScript, Node.js e integração de APIs REST, além de projetos em Flutter e Django.
+  Olá! Me chamo Matheus Ylan, sou desenvolvedor Full-Stack e estudante de Análise e Desenvolvimento de Sistemas no IFPI, com formação técnica em Eletrônica. Atuo no desenvolvimento de aplicações web e mobile de ponta a ponta, com foco em React, React Native, TypeScript, Node.js e integração de APIs REST, além de projetos em Flutter e Django.
 </p>
 
 <p align="left">
@@ -15,7 +15,7 @@
 </p>
 
 <p align="left">
-  Atualmente, Trabalho construindo APIs REST com Node.js e Express, integrando bancos de dados relacionais e não relacionais e consumindo essas APIs em interfaces web e mobile. Busco aprofundar constantemente meus conhecimentos em arquitetura de software, boas práticas de desenvolvimento, Design Patterns e documentação de APIs com Swagger/OpenAPI.
+  Atualmente, trabalho construindo APIs REST com Node.js e Express, integrando bancos de dados relacionais e não relacionais e consumindo essas APIs em interfaces web e mobile. Busco aprofundar constantemente meus conhecimentos em arquitetura de software, boas práticas de desenvolvimento, Design Patterns e documentação de APIs com Swagger/OpenAPI.
 </p>
 
 <br/>
