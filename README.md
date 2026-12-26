@@ -104,7 +104,7 @@
 </div>
 
 <div align="center">
-  <img src="https://streak-stats.demolab.com/?user=matheusydev&theme=midnight-purple&hide_border=true&v=2" width="600" alt="Sequência de contribuições de matheusydev no GitHub"/>
+  <img src="https://streak-stats.demolab.com/?user=matheusydev&theme=midnight-purple&hide_border=true&timezone=America/Sao_Paulo&v=3" width="600" alt="Sequência de contribuições de matheusydev no GitHub"/>
 </div>
 
 ---
